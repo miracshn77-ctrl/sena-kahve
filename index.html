@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sena Kahve - İnegöl/Bursa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">☕ Sena Kahve</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" onclick="scrollToSection('home')">Ana Sayfa</a></li>
+                <li><a href="#menu" class="nav-link" onclick="scrollToSection('menu')">Menü</a></li>
+                <li><a href="#galeri" class="nav-link" onclick="scrollToSection('galeri')">Galeri</a></li>
+                <li><a href="#hakkimizda" class="nav-link" onclick="scrollToSection('hakkimizda')">Hakkımızda</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Sena Kahve'ye Hoşgeldiniz</h1>
+            <p>En taze kahveleri ve lezzetli tatlılarımızla sizleri bekleriz</p>
+            <button class="btn-primary" onclick="scrollToSection('menu')">Menüyü Gör</button>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2>Menümüz</h2>
+            
+            <div class="menu-tabs">
+                <button class="tab-btn active" onclick="showCategory('kahveler')">☕ Kahveler</button>
+                <button class="tab-btn" onclick="showCategory('tatlılar')">🍰 Tatlılar</button>
+                <button class="tab-btn" onclick="showCategory('içecekler')">🧃 İçecekler</button>
+            </div>
+
+            <!-- Kahveler -->
+            <div id="kahveler" class="menu-category active">
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <img src="images/espresso.jpg" alt="Espresso">
+                        <h3>Espresso</h3>
+                        <p>Güçlü ve yoğun kahve tadı</p>
+                        <span class="price">₺25</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/cappuccino.jpg" alt="Cappuccino">
+                        <h3>Cappuccino</h3>
+                        <p>Kahve ve süt köpüğünün mükemmel birleşimi</p>
+                        <span class="price">₺35</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/latte.jpg" alt="Latte">
+                        <h3>Latte</h3>
+                        <p>Yumuşak ve kremsi kahve</p>
+                        <span class="price">₺35</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/americano.jpg" alt="Americano">
+                        <h3>Americano</h3>
+                        <p>Saf ve hafif kahve</p>
+                        <span class="price">₺30</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/mocha.jpg" alt="Mocha">
+                        <h3>Mocha</h3>
+                        <p>Kahve, çikolata ve süt karışımı</p>
+                        <span class="price">₺40</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/macchiato.jpg" alt="Macchiato">
+                        <h3>Macchiato</h3>
+                        <p>Espresso ve süt köpüğü</p>
+                        <span class="price">₺32</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tatlılar -->
+            <div id="tatlılar" class="menu-category">
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <img src="images/cheesecake.jpg" alt="Cheesecake">
+                        <h3>Cheesecake</h3>
+                        <p>Kremlı peynirli kek</p>
+                        <span class="price">₺45</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/chocolate-cake.jpg" alt="Çikolata Kek">
+                        <h3>Çikolata Kek</h3>
+                        <p>Lezzetli çikolata kek dilimi</p>
+                        <span class="price">₺40</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/brownie.jpg" alt="Brownie">
+                        <h3>Brownie</h3>
+                        <p>Çikolata severler için ideal</p>
+                        <span class="price">₺35</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/croissant.jpg" alt="Croissant">
+                        <h3>Croissant</h3>
+                        <p>Taze ve çıtır croissant</p>
+                        <span class="price">₺25</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/muffin.jpg" alt="Muffin">
+                        <h3>Muffin</h3>
+                        <p>Çeşitli lezzetlerde taze muffin</p>
+                        <span class="price">₺20</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/tiramisu.jpg" alt="Tiramisu">
+                        <h3>Tiramisu</h3>
+                        <p>İtalyan klasiği</p>
+                        <span class="price">₺50</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- İçecekler -->
+            <div id="içecekler" class="menu-category">
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <img src="images/smoothie.jpg" alt="Smoothie">
+                        <h3>Smoothie</h3>
+                        <p>Taze meyve karışımı</p>
+                        <span class="price">₺40</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/limonata.jpg" alt="Limonata">
+                        <h3>Ev Yapımı Limonata</h3>
+                        <p>Taze ve soğuk limonata</p>
+                        <span class="price">₺20</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/meyve-suyu.jpg" alt="Meyve Suyu">
+                        <h3>Taze Meyve Suyu</h3>
+                        <p>Günlük yapılan meyve suyu</p>
+                        <span class="price">₺25</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/ice-tea.jpg" alt="Buzlu Çay">
+                        <h3>Buzlu Çay</h3>
+                        <p>Serinletici buzlu çay</p>
+                        <span class="price">₺18</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/hot-chocolate.jpg" alt="Sıcak Çikolata">
+                        <h3>Sıcak Çikolata</h3>
+                        <p>Kış günleri için mükemmel</p>
+                        <span class="price">₺30</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/çay.jpg" alt="Çay">
+                        <h3>Türk Çayı</h3>
+                        <p>Geleneksel sıcak çay</p>
+                        <span class="price">₺15</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeri" class="gallery-section">
+        <div class="container">
+            <h2>Galeri</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/cafe-1.jpg" alt="Cafe Görünüş 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/cafe-2.jpg" alt="Cafe Görünüş 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/cafe-3.jpg" alt="Cafe Görünüş 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/cafe-4.jpg" alt="Cafe Görünüş 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/cafe-5.jpg" alt="Cafe Görünüş 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/cafe-6.jpg" alt="Cafe Görünüş 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="hakkimizda" class="about-section">
+        <div class="container">
+            <h2>Hakkımızda</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Sena Kahve, İnegöl'ün kalbi Kültürpark'ın içinde yer alan, kaliteli kahve ve lezzetli tatlılarıyla bilinen bir mekanıdır.</p>
+                    <p>Her sabah taze kahveler hazırlanır ve en iyi malzemeleri kullanarak özel tatlılarımız yapılır.</p>
+                    <p>Bizim hedefimiz, misafirlerimize sadece bir kahve değil, bir deneyim sunmaktır.</p>
+                </div>
+                <div class="about-info">
+                    <div class="info-card">
+                        <h3>📍 Lokasyon</h3>
+                        <p>Sena Kahve<br>Kemalpaşa, Kültürpark İçi<br>16400 İnegöl/Bursa</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🕐 Çalışma Saatleri</h3>
+                        <p>Açılış: 13:00<br>Kapanış: 00:00<br>(Her Gün Açık)</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>📞 İletişim</h3>
+                        <p>Telefon: 0530 440 32 30<br>Email: senacafe16@gmail.com<br>Instagram: @sena.kahve</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sena Kahve. Tüm hakları saklıdır.</p>
+            <div class="social-links">
+                <a href="https://instagram.com/sena.kahve" target="_blank">Instagram</a>
+                <a href="tel:05304403230">Telefon</a>
+                <a href="mailto:senacafe16@gmail.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
